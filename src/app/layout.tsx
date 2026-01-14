@@ -16,9 +16,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "464 PRO CLEANING CO | Professional Cleaning Services",
   description:
-    "Professional cleaning services for homes, offices, and businesses. Serving the Bay Area, Sacramento, and surrounding areas. Standard, deep, move-in/out, commercial, and specialty cleaning.",
+    "Professional cleaning services for homes, offices, and businesses. Serving Bucks County, Philadelphia, and surrounding areas. Licensed & Insured. Standard, deep, move-in/out, commercial, and specialty cleaning.",
   keywords:
-    "cleaning services, professional cleaning, house cleaning, office cleaning, commercial cleaning, Bay Area, Sacramento",
+    "cleaning services, professional cleaning, house cleaning, office cleaning, commercial cleaning, Bucks County, Philadelphia",
 };
 
 export default function RootLayout({

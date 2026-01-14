@@ -109,8 +109,8 @@ const features = [
     icon: Leaf,
   },
   {
-    title: "24/7 Support",
-    description: "Our customers deserve exceptional service at every step. We're dedicated to providing reliable support whenever you need it.",
+    title: "Fully Insured",
+    description: "We're fully licensed and insured for your peace of mind. Our cleaners are carefully vetted and covered.",
     icon: Clock,
   },
   {
@@ -132,9 +132,12 @@ export default function HomePage() {
               Home, Office, or Business?{" "}
               <span className="text-steel">Let&apos;s Clean It.</span>
             </h1>
+            <p className="text-steel text-lg sm:text-xl md:text-2xl font-medium mb-2 sm:mb-3">
+              Your reset, our routine.
+            </p>
             <p className="text-base sm:text-lg md:text-xl text-gray-light mb-6 sm:mb-8 max-w-2xl mx-auto px-2">
-              Proudly serving the Bay Area, Sacramento, and surrounding areas.
-              Book your professional cleaning in just 60 seconds.
+              Proudly serving Bucks County, Philadelphia, and surrounding areas.
+              Licensed &amp; Insured. Book your professional cleaning in just 60 seconds.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center px-4 sm:px-0">
               <Button
@@ -154,11 +157,11 @@ export default function HomePage() {
             </div>
             <div className="mt-6 sm:mt-8">
               <a
-                href="tel:925-393-0520"
+                href="tel:267-365-7201"
                 className="inline-flex items-center gap-2 text-silver hover:text-white active:text-white transition-colors min-h-[44px] px-4"
               >
                 <Phone className="h-5 w-5" />
-                <span className="text-base sm:text-lg">925-393-0520</span>
+                <span className="text-base sm:text-lg">267-365-7201</span>
               </a>
             </div>
           </div>
@@ -326,7 +329,7 @@ export default function HomePage() {
                 size="lg"
                 className="border-2 border-navy bg-transparent text-navy hover:bg-navy hover:text-white text-base sm:text-lg px-6 sm:px-8 min-h-[48px] w-full sm:w-auto"
               >
-                <a href="tel:925-393-0520">
+                <a href="tel:267-365-7201">
                   <Phone className="mr-2 h-5 w-5" />
                   Call Now
                 </a>

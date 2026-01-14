@@ -40,7 +40,7 @@ export default function UpholsteryPage() {
                 size="lg"
                 className="border-2 border-white bg-transparent text-white hover:bg-white/10"
               >
-                <a href="tel:925-393-0520">
+                <a href="tel:267-365-7201">
                   <Phone className="mr-2 h-5 w-5" />
                   Book Now
                 </a>
@@ -100,7 +100,7 @@ export default function UpholsteryPage() {
                 size="lg"
                 className="border-2 border-white bg-transparent text-white hover:bg-white/10"
               >
-                <a href="tel:925-393-0520">
+                <a href="tel:267-365-7201">
                   <Phone className="mr-2 h-5 w-5" />
                   Call Now
                 </a>

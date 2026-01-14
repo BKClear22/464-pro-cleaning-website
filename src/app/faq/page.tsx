@@ -125,9 +125,9 @@ export default function FAQPage() {
                 size="lg"
                 className="border-2 border-navy bg-transparent text-navy hover:bg-navy hover:text-white"
               >
-                <a href="tel:925-393-0520">
+                <a href="tel:267-365-7201">
                   <Phone className="mr-2 h-5 w-5" />
-                  925-393-0520
+                  267-365-7201
                 </a>
               </Button>
             </div>

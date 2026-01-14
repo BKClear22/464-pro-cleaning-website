@@ -16,6 +16,7 @@ const quickLinks = [
   { name: "Services", href: "/services" },
   { name: "FAQ", href: "/faq" },
   { name: "Contact", href: "/contact" },
+  { name: "Apply Now", href: "/careers" },
 ];
 
 export function Footer() {
@@ -34,7 +35,7 @@ export function Footer() {
             />
             <p className="text-gray-light text-xs sm:text-sm leading-relaxed">
               Professional cleaning services for homes and businesses. Serving
-              the Bay Area, Sacramento, and surrounding areas.
+              Bucks County, Philadelphia, and surrounding areas.
             </p>
           </div>
 
@@ -78,26 +79,26 @@ export function Footer() {
             <ul className="space-y-2 sm:space-y-3">
               <li>
                 <a
-                  href="tel:925-393-0520"
+                  href="tel:267-365-7201"
                   className="flex items-center gap-2 sm:gap-3 text-gray-light text-xs sm:text-sm hover:text-silver active:text-silver transition-colors min-h-[44px] sm:min-h-0"
                 >
                   <Phone className="h-4 w-4 flex-shrink-0" />
-                  925-393-0520
+                  267-365-7201
                 </a>
               </li>
               <li>
                 <a
-                  href="mailto:info@464procleaningco.com"
+                  href="mailto:464procleaningco@gmail.com"
                   className="flex items-center gap-2 sm:gap-3 text-gray-light text-xs sm:text-sm hover:text-silver active:text-silver transition-colors min-h-[44px] sm:min-h-0 break-all sm:break-normal"
                 >
                   <Mail className="h-4 w-4 flex-shrink-0" />
-                  info@464procleaningco.com
+                  464procleaningco@gmail.com
                 </a>
               </li>
               <li>
                 <div className="flex items-start gap-2 sm:gap-3 text-gray-light text-xs sm:text-sm">
                   <MapPin className="h-4 w-4 flex-shrink-0 mt-0.5" />
-                  <span>Bay Area, Sacramento &amp; Surrounding Areas</span>
+                  <span>Bucks County, Philadelphia &amp; Surrounding Areas</span>
                 </div>
               </li>
             </ul>

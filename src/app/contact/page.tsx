@@ -92,10 +92,10 @@ export default function ContactPage() {
                 </CardHeader>
                 <CardContent>
                   <a
-                    href="tel:925-393-0520"
+                    href="tel:267-365-7201"
                     className="text-muted-foreground hover:text-navy transition-colors"
                   >
-                    925-393-0520
+                    267-365-7201
                   </a>
                 </CardContent>
               </Card>
@@ -109,10 +109,10 @@ export default function ContactPage() {
                 </CardHeader>
                 <CardContent>
                   <a
-                    href="mailto:info@464procleaningco.com"
+                    href="mailto:464procleaningco@gmail.com"
                     className="text-muted-foreground hover:text-navy transition-colors"
                   >
-                    info@464procleaningco.com
+                    464procleaningco@gmail.com
                   </a>
                 </CardContent>
               </Card>
@@ -126,7 +126,7 @@ export default function ContactPage() {
                 </CardHeader>
                 <CardContent>
                   <p className="text-muted-foreground">
-                    Bay Area, Sacramento &amp; Surrounding Areas
+                    Bucks County, Philadelphia &amp; Surrounding Areas
                   </p>
                 </CardContent>
               </Card>

@@ -12,6 +12,7 @@ const navigation = [
   { name: "Services", href: "/services" },
   { name: "FAQ", href: "/faq" },
   { name: "Contact", href: "/contact" },
+  { name: "Apply Now", href: "/careers" },
 ];
 
 export function Header() {
@@ -20,7 +21,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full bg-navy text-white shadow-lg">
       <div className="container mx-auto px-4">
-        <div className="flex h-16 sm:h-20 items-center justify-between">
+        <div className="flex h-20 sm:h-24 items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center">
             <Image
@@ -28,7 +29,7 @@ export function Header() {
               alt="464 PRO CLEANING CO"
               width={160}
               height={60}
-              className="h-10 sm:h-14 w-auto"
+              className="h-14 sm:h-20 w-auto"
               priority
             />
           </Link>
@@ -49,11 +50,11 @@ export function Header() {
           {/* Desktop CTA */}
           <div className="hidden md:flex items-center gap-4">
             <a
-              href="tel:925-393-0520"
+              href="tel:267-365-7201"
               className="flex items-center gap-2 text-sm text-white/90 hover:text-silver transition-colors"
             >
               <Phone className="h-4 w-4" />
-              925-393-0520
+              267-365-7201
             </a>
             <Button
               asChild
@@ -85,11 +86,11 @@ export function Header() {
                 ))}
                 <hr className="border-navy-light my-4" />
                 <a
-                  href="tel:925-393-0520"
+                  href="tel:267-365-7201"
                   className="flex items-center gap-3 text-white/90 hover:text-silver active:text-silver transition-colors py-3 min-h-[44px]"
                 >
                   <Phone className="h-5 w-5" />
-                  925-393-0520
+                  267-365-7201
                 </a>
                 <Button
                   asChild

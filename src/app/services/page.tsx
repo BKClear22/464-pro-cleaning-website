@@ -87,7 +87,7 @@ export default function ServicesPage() {
               <span className="text-steel">Let&apos;s Clean It.</span>
             </h1>
             <p className="text-lg text-gray-light mb-8">
-              Proudly serving the Bay Area, Sacramento, and surrounding areas.
+              Proudly serving the Bucks County, Philadelphia, and surrounding areas.
               Book your professional cleaning in just 60 seconds.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -103,9 +103,9 @@ export default function ServicesPage() {
                 size="lg"
                 className="border-2 border-white bg-transparent text-white hover:bg-white/10"
               >
-                <a href="tel:925-393-0520">
+                <a href="tel:267-365-7201">
                   <Phone className="mr-2 h-5 w-5" />
-                  925-393-0520
+                  267-365-7201
                 </a>
               </Button>
             </div>
